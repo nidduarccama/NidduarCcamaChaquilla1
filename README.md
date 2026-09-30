@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Padrón de Nacimientos (JavaFX + Maven)
 
 CRUD de escritorio para actas de nacimiento. Base de datos: `ArrayList`.
@@ -12,3 +13,6 @@ Requiere JDK 17+ y Maven.
 - repository: Repositorio<T> (interfaz), ActaRepositorio (ArrayList)
 - controller: ActaController (validaciones y lógica)
 - view: MainApp (JavaFX)
+=======
+# NidduarCcamaChaquilla1
+>>>>>>> 12bcd70b62ed9df66946de58e33ce56cb4f6b67c
